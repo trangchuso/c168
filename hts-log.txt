@@ -1,0 +1,334 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 30 Jun 2026 13:53:16 at https://bacc1688world.co/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://bacc1688world.co/ -O1 "C:\My Web Sites\C168" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:53:53	Error: 	"Not Found" (404) at link https://bacc1688world.co/i (from https://bacc1688world.co/)
+13:53:55	Error: 	"Not Found" (404) at link https://bacc1688world.co/Firefox/ (from https://bacc1688world.co/)
+13:53:55	Error: 	"Method Not Allowed" (405) at link https://bacc1688world.co/xmlrpc.php (from https://bacc1688world.co/)
+13:53:55	Error: 	"Not Found" (404) at link https://bacc1688world.co/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/)
+13:54:00	Error: 	"Not Found" (404) at link https://bacc1688world.co/cdn-cgi/l/email-protection (from https://bacc1688world.co/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/vi-vn/i (from https://bacc1688world.co/vi-vn/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/vi-vn/Firefox/ (from https://bacc1688world.co/vi-vn/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/vi-vn/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/vi-vn/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/ceo-c168-nam-thong/i (from https://bacc1688world.co/ceo-c168-nam-thong/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/ceo-c168-nam-thong/Firefox/ (from https://bacc1688world.co/ceo-c168-nam-thong/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/ceo-c168-nam-thong/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/ceo-c168-nam-thong/)
+13:57:10	Warning: 	Moved Permanently for https://bacc1688world.co/?p=340
+13:57:10	Warning: 	File has moved from https://bacc1688world.co/?p=340 to https://bacc1688world.co/ceo-c168-nam-thong/
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-c168/i (from https://bacc1688world.co/gioi-thieu-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-c168/Firefox/ (from https://bacc1688world.co/gioi-thieu-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/gioi-thieu-c168/)
+13:57:10	Warning: 	Moved Permanently for https://bacc1688world.co/?p=107
+13:57:10	Warning: 	File has moved from https://bacc1688world.co/?p=107 to https://bacc1688world.co/gioi-thieu-c168/
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/sanh-game-hot-c168/i (from https://bacc1688world.co/sanh-game-hot-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/sanh-game-hot-c168/Firefox/ (from https://bacc1688world.co/sanh-game-hot-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/sanh-game-hot-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/sanh-game-hot-c168/)
+13:57:10	Warning: 	Moved Permanently for https://bacc1688world.co/?p=75
+13:57:10	Warning: 	File has moved from https://bacc1688world.co/?p=75 to https://bacc1688world.co/sanh-game-hot-c168/
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/the-thao-c168/i (from https://bacc1688world.co/the-thao-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/the-thao-c168/Firefox/ (from https://bacc1688world.co/the-thao-c168/)
+13:57:10	Error: 	"Not Found" (404) at link https://bacc1688world.co/the-thao-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/the-thao-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=79
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=79 to https://bacc1688world.co/the-thao-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/ban-ca-c168/i (from https://bacc1688world.co/ban-ca-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/ban-ca-c168/Firefox/ (from https://bacc1688world.co/ban-ca-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/ban-ca-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/ban-ca-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=81
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=81 to https://bacc1688world.co/ban-ca-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/da-ga-c168/i (from https://bacc1688world.co/da-ga-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/da-ga-c168/Firefox/ (from https://bacc1688world.co/da-ga-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/da-ga-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/da-ga-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=83
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=83 to https://bacc1688world.co/da-ga-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/live-casino-c168/i (from https://bacc1688world.co/live-casino-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/live-casino-c168/Firefox/ (from https://bacc1688world.co/live-casino-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/live-casino-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/live-casino-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=77
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=77 to https://bacc1688world.co/live-casino-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/no-hu-doi-thuong-c168/i (from https://bacc1688world.co/no-hu-doi-thuong-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/no-hu-doi-thuong-c168/Firefox/ (from https://bacc1688world.co/no-hu-doi-thuong-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/no-hu-doi-thuong-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/no-hu-doi-thuong-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=85
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=85 to https://bacc1688world.co/no-hu-doi-thuong-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/so-mo-lo-de-c168/i (from https://bacc1688world.co/so-mo-lo-de-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/so-mo-lo-de-c168/Firefox/ (from https://bacc1688world.co/so-mo-lo-de-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/so-mo-lo-de-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/so-mo-lo-de-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=87
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=87 to https://bacc1688world.co/so-mo-lo-de-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/huong-dan-c168/i (from https://bacc1688world.co/huong-dan-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/huong-dan-c168/Firefox/ (from https://bacc1688world.co/huong-dan-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/huong-dan-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/huong-dan-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=89
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=89 to https://bacc1688world.co/huong-dan-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-ky-c168/i (from https://bacc1688world.co/dang-ky-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-ky-c168/Firefox/ (from https://bacc1688world.co/dang-ky-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-ky-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/dang-ky-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=91
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=91 to https://bacc1688world.co/dang-ky-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-nhap-c168/i (from https://bacc1688world.co/dang-nhap-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-nhap-c168/Firefox/ (from https://bacc1688world.co/dang-nhap-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/dang-nhap-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/dang-nhap-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=93
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=93 to https://bacc1688world.co/dang-nhap-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/nap-tien-c168/i (from https://bacc1688world.co/nap-tien-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/nap-tien-c168/Firefox/ (from https://bacc1688world.co/nap-tien-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/nap-tien-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/nap-tien-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=95
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=95 to https://bacc1688world.co/nap-tien-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/rut-tien-c168/i (from https://bacc1688world.co/rut-tien-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/rut-tien-c168/Firefox/ (from https://bacc1688world.co/rut-tien-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/rut-tien-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/rut-tien-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=97
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=97 to https://bacc1688world.co/rut-tien-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tai-app-c168/i (from https://bacc1688world.co/tai-app-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tai-app-c168/Firefox/ (from https://bacc1688world.co/tai-app-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tai-app-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tai-app-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=99
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=99 to https://bacc1688world.co/tai-app-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/chinh-sach-c168/i (from https://bacc1688world.co/chinh-sach-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/chinh-sach-c168/Firefox/ (from https://bacc1688world.co/chinh-sach-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/chinh-sach-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/chinh-sach-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=101
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=101 to https://bacc1688world.co/chinh-sach-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khieu-nai-va-khieu-kien/i (from https://bacc1688world.co/khieu-nai-va-khieu-kien/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khieu-nai-va-khieu-kien/Firefox/ (from https://bacc1688world.co/khieu-nai-va-khieu-kien/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khieu-nai-va-khieu-kien/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/khieu-nai-va-khieu-kien/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=109
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=109 to https://bacc1688world.co/khieu-nai-va-khieu-kien/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/mien-tru-trach-nhiem/i (from https://bacc1688world.co/mien-tru-trach-nhiem/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/mien-tru-trach-nhiem/Firefox/ (from https://bacc1688world.co/mien-tru-trach-nhiem/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/mien-tru-trach-nhiem/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/mien-tru-trach-nhiem/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=105
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=105 to https://bacc1688world.co/mien-tru-trach-nhiem/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/choi-co-trach-nhiem/i (from https://bacc1688world.co/choi-co-trach-nhiem/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/choi-co-trach-nhiem/Firefox/ (from https://bacc1688world.co/choi-co-trach-nhiem/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/choi-co-trach-nhiem/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/choi-co-trach-nhiem/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=103
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=103 to https://bacc1688world.co/choi-co-trach-nhiem/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khuyen-mai-c168/i (from https://bacc1688world.co/khuyen-mai-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khuyen-mai-c168/Firefox/ (from https://bacc1688world.co/khuyen-mai-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/khuyen-mai-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/khuyen-mai-c168/)
+13:57:11	Warning: 	Moved Permanently for https://bacc1688world.co/?p=18
+13:57:11	Warning: 	File has moved from https://bacc1688world.co/?p=18 to https://bacc1688world.co/khuyen-mai-c168/
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/i (from https://bacc1688world.co/tin-tuc-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/Firefox/ (from https://bacc1688world.co/tin-tuc-c168/)
+13:57:11	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tin-tuc-c168/)
+13:58:19	Warning: 	Moved Permanently for https://bacc1688world.co/2026/03/
+13:58:19	Warning: 	File has moved from https://bacc1688world.co/2026/03/ to https://bacc1688world.co
+13:58:19	Error: 	"Not Found" (404) at link https://bacc1688world.co/soi-cau-baccarat/i (from https://bacc1688world.co/soi-cau-baccarat/)
+13:58:19	Error: 	"Not Found" (404) at link https://bacc1688world.co/soi-cau-baccarat/Firefox/ (from https://bacc1688world.co/soi-cau-baccarat/)
+13:58:19	Error: 	"Not Found" (404) at link https://bacc1688world.co/soi-cau-baccarat/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/soi-cau-baccarat/)
+13:58:19	Warning: 	Moved Permanently for https://bacc1688world.co/?p=922
+13:58:19	Warning: 	File has moved from https://bacc1688world.co/?p=922 to https://bacc1688world.co/soi-cau-baccarat/
+13:58:25	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-nhan-biet-ga-da-hay/i (from https://bacc1688world.co/cach-nhan-biet-ga-da-hay/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-nhan-biet-ga-da-hay/Firefox/ (from https://bacc1688world.co/cach-nhan-biet-ga-da-hay/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-nhan-biet-ga-da-hay/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/cach-nhan-biet-ga-da-hay/)
+13:58:26	Warning: 	Moved Permanently for https://bacc1688world.co/?p=913
+13:58:26	Warning: 	File has moved from https://bacc1688world.co/?p=913 to https://bacc1688world.co/cach-nhan-biet-ga-da-hay/
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-bat-cau-tai-xiu/i (from https://bacc1688world.co/cach-bat-cau-tai-xiu/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-bat-cau-tai-xiu/Firefox/ (from https://bacc1688world.co/cach-bat-cau-tai-xiu/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cach-bat-cau-tai-xiu/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/cach-bat-cau-tai-xiu/)
+13:58:26	Warning: 	Moved Permanently for https://bacc1688world.co/?p=905
+13:58:26	Warning: 	File has moved from https://bacc1688world.co/?p=905 to https://bacc1688world.co/cach-bat-cau-tai-xiu/
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/i (from https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/Firefox/ (from https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/)
+13:58:26	Warning: 	Moved Permanently for https://bacc1688world.co/?p=887
+13:58:26	Warning: 	File has moved from https://bacc1688world.co/?p=887 to https://bacc1688world.co/cong-thuc-tinh-tai-xiu-c168/
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/i (from https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/Firefox/ (from https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/)
+13:58:26	Warning: 	Moved Permanently for https://bacc1688world.co/?p=845
+13:58:26	Warning: 	File has moved from https://bacc1688world.co/?p=845 to https://bacc1688world.co/nhiem-vu-casino-moi-ngay-c168/
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/i (from https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/Firefox/ (from https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/)
+13:58:26	Warning: 	Moved Permanently for https://bacc1688world.co/?p=838
+13:58:26	Warning: 	File has moved from https://bacc1688world.co/?p=838 to https://bacc1688world.co/san-code-doi-thuong-mien-phi-c168/
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/2/i (from https://bacc1688world.co/tin-tuc-c168/page/2/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/2/Firefox/ (from https://bacc1688world.co/tin-tuc-c168/page/2/)
+13:58:26	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/2/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tin-tuc-c168/page/2/)
+13:59:39	Warning: 	Moved Permanently for https://bacc1688world.co/tin-tuc-c168/page/1/
+13:59:39	Warning: 	File has moved from https://bacc1688world.co/tin-tuc-c168/page/1/ to https://bacc1688world.co/tin-tuc-c168/
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/thang-thua-sat-nut-casino-c168/i (from https://bacc1688world.co/thang-thua-sat-nut-casino-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/thang-thua-sat-nut-casino-c168/Firefox/ (from https://bacc1688world.co/thang-thua-sat-nut-casino-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/thang-thua-sat-nut-casino-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/thang-thua-sat-nut-casino-c168/)
+13:59:39	Warning: 	Moved Permanently for https://bacc1688world.co/?p=828
+13:59:39	Warning: 	File has moved from https://bacc1688world.co/?p=828 to https://bacc1688world.co/thang-thua-sat-nut-casino-c168/
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-3-ngay-c168/i (from https://bacc1688world.co/nhiem-vu-3-ngay-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-3-ngay-c168/Firefox/ (from https://bacc1688world.co/nhiem-vu-3-ngay-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/nhiem-vu-3-ngay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/nhiem-vu-3-ngay-c168/)
+13:59:39	Warning: 	Moved Permanently for https://bacc1688world.co/?p=819
+13:59:39	Warning: 	File has moved from https://bacc1688world.co/?p=819 to https://bacc1688world.co/nhiem-vu-3-ngay-c168/
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/i (from https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/Firefox/ (from https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/)
+13:59:39	Warning: 	Moved Permanently for https://bacc1688world.co/?p=807
+13:59:39	Warning: 	File has moved from https://bacc1688world.co/?p=807 to https://bacc1688world.co/li-xi-bi-mat-moi-ngay-c168/
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/i (from https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/Firefox/ (from https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/)
+13:59:39	Warning: 	Moved Permanently for https://bacc1688world.co/?p=792
+13:59:39	Warning: 	File has moved from https://bacc1688world.co/?p=792 to https://bacc1688world.co/hoan-tra-tuc-thoi-2-c168/
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/3/i (from https://bacc1688world.co/tin-tuc-c168/page/3/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/3/Firefox/ (from https://bacc1688world.co/tin-tuc-c168/page/3/)
+13:59:39	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/3/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tin-tuc-c168/page/3/)
+14:00:54	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/4/i (from https://bacc1688world.co/tin-tuc-c168/page/4/)
+14:00:54	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/4/Firefox/ (from https://bacc1688world.co/tin-tuc-c168/page/4/)
+14:00:54	Error: 	"Not Found" (404) at link https://bacc1688world.co/tin-tuc-c168/page/4/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tin-tuc-c168/page/4/)
+14:01:46	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/i (from https://bacc1688world.co/author/admin/)
+14:01:46	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/Firefox/ (from https://bacc1688world.co/author/admin/)
+14:01:46	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/author/admin/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/i (from https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/Firefox/ (from https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=781
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=781 to https://bacc1688world.co/dac-quyen-mung-sinh-nhat-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/diem-danh-moi-ngay-c168/i (from https://bacc1688world.co/diem-danh-moi-ngay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/diem-danh-moi-ngay-c168/Firefox/ (from https://bacc1688world.co/diem-danh-moi-ngay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/diem-danh-moi-ngay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/diem-danh-moi-ngay-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=769
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=769 to https://bacc1688world.co/diem-danh-moi-ngay-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-thuong-cung-jili-c168/i (from https://bacc1688world.co/san-thuong-cung-jili-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-thuong-cung-jili-c168/Firefox/ (from https://bacc1688world.co/san-thuong-cung-jili-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/san-thuong-cung-jili-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/san-thuong-cung-jili-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=698
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=698 to https://bacc1688world.co/san-thuong-cung-jili-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thuong-ngay-vang-c168/i (from https://bacc1688world.co/thuong-ngay-vang-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thuong-ngay-vang-c168/Firefox/ (from https://bacc1688world.co/thuong-ngay-vang-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thuong-ngay-vang-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/thuong-ngay-vang-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=679
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=679 to https://bacc1688world.co/thuong-ngay-vang-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/bao-hiem-thua-cuoc-c168/i (from https://bacc1688world.co/bao-hiem-thua-cuoc-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/bao-hiem-thua-cuoc-c168/Firefox/ (from https://bacc1688world.co/bao-hiem-thua-cuoc-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/bao-hiem-thua-cuoc-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/bao-hiem-thua-cuoc-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=671
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=671 to https://bacc1688world.co/bao-hiem-thua-cuoc-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/cuoc-deu-tay-c168/i (from https://bacc1688world.co/cuoc-deu-tay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/cuoc-deu-tay-c168/Firefox/ (from https://bacc1688world.co/cuoc-deu-tay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/cuoc-deu-tay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/cuoc-deu-tay-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=657
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=657 to https://bacc1688world.co/cuoc-deu-tay-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gop-y-hay-c168/i (from https://bacc1688world.co/gop-y-hay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gop-y-hay-c168/Firefox/ (from https://bacc1688world.co/gop-y-hay-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gop-y-hay-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/gop-y-hay-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=647
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=647 to https://bacc1688world.co/gop-y-hay-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tien-nap-c168/i (from https://bacc1688world.co/hoan-tra-tien-nap-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tien-nap-c168/Firefox/ (from https://bacc1688world.co/hoan-tra-tien-nap-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/hoan-tra-tien-nap-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/hoan-tra-tien-nap-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=635
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=635 to https://bacc1688world.co/hoan-tra-tien-nap-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/vong-quay-may-man-c168/i (from https://bacc1688world.co/vong-quay-may-man-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/vong-quay-may-man-c168/Firefox/ (from https://bacc1688world.co/vong-quay-may-man-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/vong-quay-may-man-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/vong-quay-may-man-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=627
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=627 to https://bacc1688world.co/vong-quay-may-man-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thu-6-ngay-vang-c168/i (from https://bacc1688world.co/thu-6-ngay-vang-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thu-6-ngay-vang-c168/Firefox/ (from https://bacc1688world.co/thu-6-ngay-vang-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/thu-6-ngay-vang-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/thu-6-ngay-vang-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=611
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=611 to https://bacc1688world.co/thu-6-ngay-vang-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-ban-be-c168/i (from https://bacc1688world.co/gioi-thieu-ban-be-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-ban-be-c168/Firefox/ (from https://bacc1688world.co/gioi-thieu-ban-be-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/gioi-thieu-ban-be-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/gioi-thieu-ban-be-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=602
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=602 to https://bacc1688world.co/gioi-thieu-ban-be-c168/
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-vip-c168/i (from https://bacc1688world.co/dac-quyen-vip-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-vip-c168/Firefox/ (from https://bacc1688world.co/dac-quyen-vip-c168/)
+14:01:58	Error: 	"Not Found" (404) at link https://bacc1688world.co/dac-quyen-vip-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/dac-quyen-vip-c168/)
+14:01:58	Warning: 	Moved Permanently for https://bacc1688world.co/?p=593
+14:01:58	Warning: 	File has moved from https://bacc1688world.co/?p=593 to https://bacc1688world.co/dac-quyen-vip-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/i (from https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/Firefox/ (from https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=581
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=581 to https://bacc1688world.co/c168-chao-xuan-binh-ngo-2026/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-tri-an-dip-noel/i (from https://bacc1688world.co/c168-tri-an-dip-noel/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-tri-an-dip-noel/Firefox/ (from https://bacc1688world.co/c168-tri-an-dip-noel/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-tri-an-dip-noel/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-tri-an-dip-noel/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=572
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=572 to https://bacc1688world.co/c168-tri-an-dip-noel/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/chien-luoc-phat-trien-c168/i (from https://bacc1688world.co/chien-luoc-phat-trien-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/chien-luoc-phat-trien-c168/Firefox/ (from https://bacc1688world.co/chien-luoc-phat-trien-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/chien-luoc-phat-trien-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/chien-luoc-phat-trien-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=563
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=563 to https://bacc1688world.co/chien-luoc-phat-trien-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/lich-su-hinh-thanh-c168/i (from https://bacc1688world.co/lich-su-hinh-thanh-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/lich-su-hinh-thanh-c168/Firefox/ (from https://bacc1688world.co/lich-su-hinh-thanh-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/lich-su-hinh-thanh-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/lich-su-hinh-thanh-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=553
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=553 to https://bacc1688world.co/lich-su-hinh-thanh-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/top-nha-cai-c168/i (from https://bacc1688world.co/top-nha-cai-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/top-nha-cai-c168/Firefox/ (from https://bacc1688world.co/top-nha-cai-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/top-nha-cai-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/top-nha-cai-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=539
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=539 to https://bacc1688world.co/top-nha-cai-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-khuyen-mai-thang-12/i (from https://bacc1688world.co/c168-khuyen-mai-thang-12/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-khuyen-mai-thang-12/Firefox/ (from https://bacc1688world.co/c168-khuyen-mai-thang-12/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-khuyen-mai-thang-12/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-khuyen-mai-thang-12/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=528
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=528 to https://bacc1688world.co/c168-khuyen-mai-thang-12/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/bua-com-yeu-thuong-c168/i (from https://bacc1688world.co/bua-com-yeu-thuong-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/bua-com-yeu-thuong-c168/Firefox/ (from https://bacc1688world.co/bua-com-yeu-thuong-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/bua-com-yeu-thuong-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/bua-com-yeu-thuong-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=520
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=520 to https://bacc1688world.co/bua-com-yeu-thuong-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-huong-ve-mien-trung/i (from https://bacc1688world.co/c168-huong-ve-mien-trung/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-huong-ve-mien-trung/Firefox/ (from https://bacc1688world.co/c168-huong-ve-mien-trung/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-huong-ve-mien-trung/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-huong-ve-mien-trung/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=512
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=512 to https://bacc1688world.co/c168-huong-ve-mien-trung/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/tam-nhin-c168/i (from https://bacc1688world.co/tam-nhin-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/tam-nhin-c168/Firefox/ (from https://bacc1688world.co/tam-nhin-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/tam-nhin-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/tam-nhin-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=487
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=487 to https://bacc1688world.co/tam-nhin-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/su-menh-c168/i (from https://bacc1688world.co/su-menh-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/su-menh-c168/Firefox/ (from https://bacc1688world.co/su-menh-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/su-menh-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/su-menh-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=478
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=478 to https://bacc1688world.co/su-menh-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/motorola-c168/i (from https://bacc1688world.co/motorola-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/motorola-c168/Firefox/ (from https://bacc1688world.co/motorola-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/motorola-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/motorola-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=468
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=468 to https://bacc1688world.co/motorola-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/may-in-ma-vach-postek-c168/i (from https://bacc1688world.co/may-in-ma-vach-postek-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/may-in-ma-vach-postek-c168/Firefox/ (from https://bacc1688world.co/may-in-ma-vach-postek-c168/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/may-in-ma-vach-postek-c168/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/may-in-ma-vach-postek-c168/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=441
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=441 to https://bacc1688world.co/may-in-ma-vach-postek-c168/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/cau-hoi-thuong-gap/i (from https://bacc1688world.co/cau-hoi-thuong-gap/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/cau-hoi-thuong-gap/Firefox/ (from https://bacc1688world.co/cau-hoi-thuong-gap/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/cau-hoi-thuong-gap/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/cau-hoi-thuong-gap/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=333
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=333 to https://bacc1688world.co/cau-hoi-thuong-gap/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-co-uy-tin-khong/i (from https://bacc1688world.co/c168-co-uy-tin-khong/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-co-uy-tin-khong/Firefox/ (from https://bacc1688world.co/c168-co-uy-tin-khong/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-co-uy-tin-khong/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-co-uy-tin-khong/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=325
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=325 to https://bacc1688world.co/c168-co-uy-tin-khong/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/i (from https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/Firefox/ (from https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/?p=317
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/?p=317 to https://bacc1688world.co/c168-gia-nhap-lien-minh-okvip/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/2/i (from https://bacc1688world.co/author/admin/page/2/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/2/Firefox/ (from https://bacc1688world.co/author/admin/page/2/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/2/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/author/admin/page/2/)
+14:01:59	Warning: 	Moved Permanently for https://bacc1688world.co/author/admin/page/1/
+14:01:59	Warning: 	File has moved from https://bacc1688world.co/author/admin/page/1/ to https://bacc1688world.co/author/admin/
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/3/i (from https://bacc1688world.co/author/admin/page/3/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/3/Firefox/ (from https://bacc1688world.co/author/admin/page/3/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/3/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/author/admin/page/3/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/4/i (from https://bacc1688world.co/author/admin/page/4/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/4/Firefox/ (from https://bacc1688world.co/author/admin/page/4/)
+14:01:59	Error: 	"Not Found" (404) at link https://bacc1688world.co/author/admin/page/4/aHR0cHM6Ly90aW55bC5pby9DSVBG (from https://bacc1688world.co/author/admin/page/4/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 minutes 43 seconds : 910 links scanned, 646 files written (31460656 bytes overall) [25235667 bytes received at 48251 bytes/sec], 34118386 bytes transferred using HTTP compression in 584 files, ratio 44%, 101.1 requests per connection
+(203 errors, 120 warnings, 0 messages)
